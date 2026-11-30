@@ -1,4 +1,4 @@
-# Caso de prueba: Inicio de sesión
-- **Precondición:** El usuario tiene una cuenta activa.
-- **Paso 1: ** Abrir la pagina de acceso.
-- **Resultado esperado: ** Se muestra el formulario de correo y contraseña.
+# Test Case: User Login
+- **Precondition:** The user has an active account.
+- **Step 1:** Open the login page.
+- **Expected Result:** The email and password form is displayed.
